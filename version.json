@@ -1,7 +1,7 @@
 {
-    "version": "2.0.3",
+    "version": "2.0.4",
     "files": {
         "AimOptByDexter.dll": "8de5a552d1142cf79ca754a13fc37236d5913c7cf70cbe08281662e2ad09fbc5",
-        "Client.dll": "26fe3e7c49e9edaa32fbe4552ffddc57032bcd608a81526d158467133538bb18"
+        "Client.dll": "ce7fe05a40e6e9a8bd987f406cf8cbe8bcc2a8aa9d9c25eff9184246d23fe0e0"
     }
 }
